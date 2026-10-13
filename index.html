@@ -353,6 +353,7 @@ try { var _s = JSON.parse(localStorage.getItem('dangamble_v1')); if (_s && _s.th
       <span data-i18n="relapse.dateLabel">その日を選んでください</span>
       <input type="date" id="relapseDate" />
     </label>
+    <p class="hint" id="relapseDatePreview"></p>
     <label class="field">
       <span data-i18n="relapse.amountLabel">いくら使いましたか？（任意）</span>
       <input type="number" id="relapseAmount" min="0" step="1" max="100000000" data-i18n-ph="relapse.amountPh" placeholder="例: 20000" />
